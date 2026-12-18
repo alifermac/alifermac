@@ -1,6 +1,6 @@
 # Oi, eu sou o Alifer 👋
 
-Estudante de **Engenharia de Computação no Inatel (2025–2029)**, focado em **APIs e back-end com Python, visão computacional e sistemas embarcados**.
+Estudante de **Engenharia de Computação no Inatel (2025–2029)**, focado em **APIs, back-end, Front-end com Python, visão computacional e sistemas embarcados**.
 
 Atualmente estou aprofundando meus estudos por meio do **Start_Inatel**, **Fábrica de Talentos** e **Summer School 2026**, construindo projetos práticos para evoluir na escrita de código limpo e na integração entre software e hardware.
 
