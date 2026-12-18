@@ -20,6 +20,6 @@ Atualmente estou aprofundando meus estudos técnicos e desenvolvendo *soft skill
 * **Ferramentas:** Git, GitHub, Git Bash, Docker, VS Code
 
 ### Onde me encontrar
-* **Portfólio:** alifermac.vercel.app
+* **Portfólio:** https://alifermac.vercel.app
 * **LinkedIn:** https://www.linkedin.com/in/alifermac/
 * **GitHub:** https://github.com/alifermac
