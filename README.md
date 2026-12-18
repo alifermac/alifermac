@@ -1,16 +1,25 @@
-## Hi there 👋
+# Oi, eu sou o Alifer 👋
 
-<!--
-**alifermac/alifermac** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Engenharia de Computação no Inatel (2025–2029)**, focado em **APIs e back-end com Python, visão computacional e sistemas embarcados**.
 
-Here are some ideas to get you started:
+Atualmente estou aprofundando meus estudos por meio do **Start_Inatel**, **Fábrica de Talentos** e **Summer School 2026**, construindo projetos práticos para evoluir na escrita de código limpo e na integração entre software e hardware.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### O que estou buscando
+* **Estágio** ou oportunidades práticas em desenvolvimento de software, back-end, visão computacional ou sistemas embarcados.
+* Trocar ideias, participar de projetos reais e aprender com outros devs.
+
+### O que venho construindo
+* **HaptiGuide:** Óculos inteligentes com ESP32 e sensores ultrassônicos com alertas por vibração para identificação de obstáculos.
+* **API de Indicadores:** API REST em Python, FastAPI, PostgreSQL e SQLAlchemy para gerenciamento de registros.
+* **Visão Computacional:** Experimentos e aplicações de detecção e rastreamento de objetos com YOLOv12 e ByteTrack.
+
+### Stack do dia a dia
+* **Linguagens:** Python, C++, SQL
+* **Back-end e banco:** FastAPI, PostgreSQL, SQLAlchemy, Swagger
+* **Visão e hardware:** OpenCV, NumPy, Matplotlib, LabelImg, YOLOv12, ByteTrack, ESP32
+* **Ferramentas:** Git, GitHub, Git Bash, Docker, VS Code
+
+### Onde me encontrar
+* **Portfólio:** 
+* **LinkedIn:** https://www.linkedin.com/in/alifermac/
+* **GitHub:** https://github.com/alifermac
